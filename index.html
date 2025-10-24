@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Elvira - Ein gemütliches Café in Berlin-Reinickendorf. 24 Stunden geöffnet mit freundlichem Service, köstlichem Kaffee und entspannter Atmosphäre.">
+    <meta name="keywords" content="Café Berlin, Café Elvira, Kaffee Berlin, Café Reinickendorf, 24 Stunden Café">
+    <meta name="author" content="Café Elvira">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Café Elvira Berlin - Ihr gemütliches Café in Reinickendorf">
+    <meta property="og:description" content="24 Stunden geöffnet mit freundlichem Service, köstlichem Kaffee und entspannter Atmosphäre.">
+    <meta property="og:image" content="images/downloaded/image-1.jpg">
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Cafe",
+      "name": "Café Elvira",
+      "image": "images/downloaded/image-1.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Scharnweberstraße 69",
+        "addressLocality": "Berlin",
+        "postalCode": "13405",
+        "addressCountry": "DE"
+      },
+      "telephone": "+49 30 28657025",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.3",
+        "reviewCount": "10"
+      }
+    }
+    </script>
+
+    <title>Café Elvira Berlin - Gemütliches 24h Café in Reinickendorf</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Café Elvira</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Über Uns</a></li>
+                <li><a href="#menu" class="nav-link">Menü</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#reviews" class="nav-link">Bewertungen</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Café Elvira</h1>
+            <p class="hero-subtitle">Ihr gemütliches Café im Herzen von Berlin-Reinickendorf</p>
+            <p class="hero-tagline">24 Stunden geöffnet • Freundlicher Service • Erstklassiger Kaffee</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Unsere Karte</a>
+                <a href="#contact" class="btn btn-secondary">Kontakt</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Willkommen</span>
+                <h2 class="section-title">Über Café Elvira</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Ein gemütlicher Treffpunkt für Kaffeeliebhaber und Genießer mitten in Berlin-Reinickendorf.</p>
+                    <p>Das Café Elvira ist ein liebevoll eingerichtetes, kleines Café, das zum Verweilen einlädt. Mit freundlichem und aufmerksamem Service bieten wir unseren Gästen eine entspannte Atmosphäre und erstklassigen Kaffee zu den günstigsten Preisen in Berlin.</p>
+                    <p>Egal ob früh am Morgen oder spät in der Nacht – bei uns sind Sie herzlich willkommen. Unser Café ist 24 Stunden am Tag, 7 Tage die Woche für Sie geöffnet.</p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">☕</div>
+                            <h3>Erstklassiger Kaffee</h3>
+                            <p>Frisch gebrühter Kaffee aus hochwertigen Bohnen</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🕐</div>
+                            <h3>24/7 Geöffnet</h3>
+                            <p>Immer für Sie da, Tag und Nacht</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📶</div>
+                            <h3>Kostenloses WiFi</h3>
+                            <p>Arbeiten oder entspannen mit schnellem Internet</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💰</div>
+                            <h3>Faire Preise</h3>
+                            <p>Beste Qualität zu günstigen Preisen</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <img src="images/downloaded/image-5.jpg" alt="Café Elvira Interior" loading="lazy">
+                    <div class="about-image-overlay">
+                        <div class="rating-badge">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-text">4.3/5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Genießen Sie</span>
+                <h2 class="section-title">Unsere Karte</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Coffee & Espresso -->
+                <div class="menu-category">
+                    <h3 class="category-title">☕ Kaffee & Espresso</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Espresso</h4>
+                                <span class="item-price">2.50 €</span>
+                            </div>
+                            <p class="item-description">Klassischer italienischer Espresso</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Cappuccino</h4>
+                                <span class="item-price">3.20 €</span>
+                            </div>
+                            <p class="item-description">Mit aufgeschäumter Milch</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Latte Macchiato</h4>
+                                <span class="item-price">3.50 €</span>
+                            </div>
+                            <p class="item-description">Im hohen Glas serviert</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Americano</h4>
+                                <span class="item-price">2.80 €</span>
+                            </div>
+                            <p class="item-description">Espresso mit heißem Wasser</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Flat White</h4>
+                                <span class="item-price">3.80 €</span>
+                            </div>
+                            <p class="item-description">Doppelter Espresso mit Mikroschaum</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast -->
+                <div class="menu-category">
+                    <h3 class="category-title">🥐 Frühstück</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Berliner Frühstück</h4>
+                                <span class="item-price">6.50 €</span>
+                            </div>
+                            <p class="item-description">Brötchen, Butter, Marmelade, Aufschnitt</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Croissant</h4>
+                                <span class="item-price">2.20 €</span>
+                            </div>
+                            <p class="item-description">Frisch gebacken</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Müsli</h4>
+                                <span class="item-price">5.50 €</span>
+                            </div>
+                            <p class="item-description">Mit Joghurt und frischen Früchten</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cakes & Pastries -->
+                <div class="menu-category">
+                    <h3 class="category-title">🍰 Kuchen & Gebäck</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Käsekuchen</h4>
+                                <span class="item-price">3.80 €</span>
+                            </div>
+                            <p class="item-description">Hausgemacht</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Apfelkuchen</h4>
+                                <span class="item-price">4.20 €</span>
+                            </div>
+                            <p class="item-description">Mit Sahne</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Brownies</h4>
+                                <span class="item-price">3.50 €</span>
+                            </div>
+                            <p class="item-description">Schokoladig und saftig</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cold Drinks -->
+                <div class="menu-category">
+                    <h3 class="category-title">🥤 Kaltgetränke</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Frisch gepresster Orangensaft</h4>
+                                <span class="item-price">4.50 €</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Limonade</h4>
+                                <span class="item-price">3.20 €</span>
+                            </div>
+                            <p class="item-description">Hausgemacht</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Eiskaffee</h4>
+                                <span class="item-price">4.80 €</span>
+                            </div>
+                            <p class="item-description">Mit Vanilleeis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Impressionen</span>
+                <h2 class="section-title">Unsere Galerie</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0">
+                    <img src="images/downloaded/image-1.jpg" alt="Café Elvira Außenansicht" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="images/downloaded/image-2.jpg" alt="Café Elvira Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="images/downloaded/image-3.jpg" alt="Gemütliche Atmosphäre" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="images/downloaded/image-4.jpg" alt="Café Details" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="images/downloaded/image-5.jpg" alt="Innenbereich" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="images/downloaded/image-6.jpg" alt="Café Atmosphäre" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="images/downloaded/image-7.jpg" alt="Café Elvira" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="7">
+                    <img src="images/downloaded/image-8.jpg" alt="Gemütliches Ambiente" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="8">
+                    <img src="images/downloaded/image-9.jpg" alt="Café Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="9">
+                    <img src="images/downloaded/image-10.jpg" alt="Café Details" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+        <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+        <img src="" alt="" id="lightboxImage">
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Was unsere Gäste sagen</span>
+                <h2 class="section-title">Bewertungen</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="reviews-summary">
+                <div class="rating-display">
+                    <span class="rating-number">4.3</span>
+                    <div class="rating-stars">
+                        <span class="stars-large">★★★★☆</span>
+                        <p class="rating-subtext">Basierend auf 10+ Google Bewertungen</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Very nice and comfortably furnished café with friendly and attentive service. A well-maintained small shop that invites you to linger."</p>
+                    <div class="review-author">
+                        <strong>Customer Review</strong>
+                        <span class="review-date">2024</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Nice staff and the cheapest prices I've seen in Berlin so far. Great selection of beverages with something for everyone."</p>
+                    <div class="review-author">
+                        <strong>Berlin Visitor</strong>
+                        <span class="review-date">2024</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Guter Kaffee. Cozy neighborhood café with WiFi. Open 24 hours which is very convenient."</p>
+                    <div class="review-author">
+                        <strong>Local Regular</strong>
+                        <span class="review-date">2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-cta">
+                <a href="https://www.google.com/maps/search/?api=1&query=Café%20Elvira&query_place_id=ChIJ6bnwmUxTqEcRgqp9U8_nz-Y" target="_blank" rel="noopener" class="btn btn-primary">Mehr Bewertungen auf Google</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Besuchen Sie uns</span>
+                <h2 class="section-title">Standort</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3>📍 Adresse</h3>
+                        <p>Scharnweberstraße 69<br>13405 Berlin<br>Deutschland</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🕐 Öffnungszeiten</h3>
+                        <p><strong>24 Stunden geöffnet</strong><br>
+                        Montag - Sonntag<br>
+                        Rund um die Uhr für Sie da!</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🚇 Anfahrt</h3>
+                        <p><strong>Öffentliche Verkehrsmittel:</strong><br>
+                        U-Bahn, S-Bahn und Bus in der Nähe<br>
+                        Gut erreichbar im Herzen von Reinickendorf</p>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2425.8!2d13.3!3d52.57!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a8544c9bf0e9e9%3A0xe6cfe7cf53fd7a82!2sCaf%C3%A9%20Elvira!5e0!3m2!1sde!2sde!4v1234567890"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Café Elvira Location Map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Kontaktieren Sie uns</span>
+                <h2 class="section-title">Kontakt</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Telefon</h3>
+                        <a href="tel:+493028657025">+49 30 28657025</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <a href="mailto:info@cafe-elvira.de">info@cafe-elvira.de</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🌐</div>
+                        <h3>Website</h3>
+                        <a href="https://cafe-elvira.business.site/" target="_blank" rel="noopener">cafe-elvira.business.site</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Senden Sie uns eine Nachricht</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Ihr Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Telefonnummer (optional)">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Ihre Nachricht" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Elvira</h3>
+                    <p>Ihr gemütliches Café im Herzen von Berlin-Reinickendorf. Wir freuen uns auf Ihren Besuch!</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Kontakt</h3>
+                    <p>Scharnweberstraße 69<br>13405 Berlin</p>
+                    <p>Tel: <a href="tel:+493028657025">+49 30 28657025</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Öffnungszeiten</h3>
+                    <p><strong>24 Stunden täglich</strong><br>
+                    7 Tage die Woche<br>
+                    Immer für Sie da!</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Folgen Sie uns</h3>
+                    <div class="social-links">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Café%20Elvira&query_place_id=ChIJ6bnwmUxTqEcRgqp9U8_nz-Y" target="_blank" rel="noopener" aria-label="Google Maps">📍</a>
+                        <a href="https://cafe-elvira.business.site/" target="_blank" rel="noopener" aria-label="Website">🌐</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Café Elvira Berlin. Alle Rechte vorbehalten.</p>
+                <p class="footer-credits">Website erstellt mit ❤️ für Café Elvira</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

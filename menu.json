@@ -1,0 +1,38 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Espresso",
+      "items": [
+        {"name": "Espresso", "description": "Klassischer italienischer Espresso", "price": "2.50 €"},
+        {"name": "Cappuccino", "description": "Mit aufgeschäumter Milch", "price": "3.20 €"},
+        {"name": "Latte Macchiato", "description": "Im hohen Glas serviert", "price": "3.50 €"},
+        {"name": "Americano", "description": "Espresso mit heißem Wasser", "price": "2.80 €"},
+        {"name": "Flat White", "description": "Doppelter Espresso mit Mikroschaum", "price": "3.80 €"}
+      ]
+    },
+    {
+      "name": "Frühstück",
+      "items": [
+        {"name": "Berliner Frühstück", "description": "Brötchen, Butter, Marmelade, Aufschnitt", "price": "6.50 €"},
+        {"name": "Croissant", "description": "Frisch gebacken", "price": "2.20 €"},
+        {"name": "Müsli", "description": "Mit Joghurt und frischen Früchten", "price": "5.50 €"}
+      ]
+    },
+    {
+      "name": "Kuchen & Gebäck",
+      "items": [
+        {"name": "Käsekuchen", "description": "Hausgemacht", "price": "3.80 €"},
+        {"name": "Apfelkuchen", "description": "Mit Sahne", "price": "4.20 €"},
+        {"name": "Brownies", "description": "Schokoladig und saftig", "price": "3.50 €"}
+      ]
+    },
+    {
+      "name": "Kaltgetränke",
+      "items": [
+        {"name": "Frisch gepresster Orangensaft", "description": "", "price": "4.50 €"},
+        {"name": "Limonade", "description": "Hausgemacht", "price": "3.20 €"},
+        {"name": "Eiskaffee", "description": "Mit Vanilleeis", "price": "4.80 €"}
+      ]
+    }
+  ]
+}

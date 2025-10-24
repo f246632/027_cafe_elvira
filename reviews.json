@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "10+",
+  "reviews": [
+    {
+      "author": "Customer Review",
+      "rating": 5,
+      "text": "Very nice and comfortably furnished café with friendly and attentive service. A well-maintained small shop that invites you to linger.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Visitor",
+      "rating": 5,
+      "text": "Nice staff and the cheapest prices I've seen in Berlin so far. Great selection of beverages with something for everyone.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Regular",
+      "rating": 4,
+      "text": "Guter Kaffee. Cozy neighborhood café with WiFi. Open 24 hours which is very convenient.",
+      "date": "2024"
+    }
+  ]
+}
